@@ -1,0 +1,42 @@
+yaml_version: 6
+
+project:
+  title:        "LP-Timer-IC v1"
+  author:       "Surya B"
+  discord:      ""
+  description:  "Ultra-low-power 32.768 kHz programmable timer and failsafe wake controller IC with CRC-8 protected 40-bit serial programming interface, dual-clock CDC, and DFT clock gating."
+  language:     "Verilog"
+  clock_hz:     32768
+  tiles:        "1x1"
+  top_module:   "tt_um_lp_timer_ic"
+  source_files:
+    - "tt_um_lp_timer_ic.v"
+    - "lp_timer_ic_top.v"
+
+pinout:
+  ui[0]: "prog_en (programming enable)"
+  ui[1]: "sclk (10 MHz serial programming clock)"
+  ui[2]: "sdata (serial programming data, 40-bit frame + CRC-8)"
+  ui[3]: "done_in (MCU task-complete handshake)"
+  ui[4]: "ext_wake_in (external wake input with 2-tick EMI filter)"
+  ui[5]: "test_mode (DFT bypass for ICG & reset synchronizer)"
+  ui[6]: ""
+  ui[7]: ""
+
+  uo[0]: "wake_out (MCU wake output)"
+  uo[1]: "wake_src (wake source indicator)"
+  uo[2]: "crc_err (CRC-8 programming error flag)"
+  uo[3]: "failsafe_flag (failsafe timeout flag)"
+  uo[4]: "prog_busy (CDC commit busy status)"
+  uo[5]: "prog_ovf (programming resync overflow flag)"
+  uo[6]: "wake_od_en (open-drain wake enable)"
+  uo[7]: "lock_err (lockout write error flag)"
+
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""

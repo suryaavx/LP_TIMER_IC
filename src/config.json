@@ -1,0 +1,20 @@
+{
+  "//": "Tiny Tapeout Sky130A OpenLane / LibreLane Configuration for LP-Timer-IC v1",
+  "DESIGN_NAME": "tt_um_lp_timer_ic",
+  "VERILOG_FILES": [
+    "dir::tt_um_lp_timer_ic.v",
+    "dir::lp_timer_ic_top.v"
+  ],
+  "PNR_SDC_FILE": "dir::constraints.sdc",
+  "SIGNOFF_SDC_FILE": "dir::constraints.sdc",
+  "CLOCK_PORT": "clk",
+  "CLOCK_NET": "clk",
+  "CLOCK_PERIOD": 30517.58,
+  "PL_TARGET_DENSITY_PCT": 60,
+  "RUN_POST_GRT_DESIGN_REPAIR": true,
+  "RUN_POST_GRT_RESIZER_TIMING": true,
+  "DESIGN_REPAIR_MAX_WIRE_LENGTH": 500,
+  "RUN_KLAYOUT_XOR": true,
+  "RUN_MAGIC_DRC": true,
+  "RUN_LVS": true
+}
