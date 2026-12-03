@@ -7,4 +7,14 @@ on:
 
 jobs:
   gds:
-    uses: TinyTapeout/tt-gds-action/.github/workflows/gds.yaml@tt10
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+
+      - name: Build GDS
+        uses: TinyTapeout/tt-gds-action@ttsky26e
+        with:
+          pdk: sky130A
